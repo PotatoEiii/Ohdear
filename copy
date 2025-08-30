@@ -6,4 +6,6 @@ end
 end
 toClipboard(game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame)    
 game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1281.1134, 216.999985, -1313.95166, -0.974711835, 0, -0.223465621, 0, 1, 0, 0.223465621, 0, -0.974711835)
-
+-- sam
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(4793.49023, 569.999939, -7057.96045, 0.887364686, 5.9662956e-12, -0.461068302, -5.29429885e-12, 1, 2.75083255e-12, 0.461068302, 4.18706319e-17, 0.887364686)
+-- 5k

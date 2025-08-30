@@ -10,3 +10,4 @@ repeat wait() until game.Players.LocalPlayer.Character:FindFirstChild("Humanoid"
                             until game:GetService("Players").LocalPlayer.PlayerGui.Load.Frame.Visible == false
                         end
                     end)
+repeat wait() until #game:GetService("Players").LocalPlayer.Backpack:GetChildren() > 0

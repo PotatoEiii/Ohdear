@@ -17,4 +17,5 @@ local args = {
 	"Claim1"
 }
 game:GetService("ReplicatedStorage"):WaitForChild("Connections"):WaitForChild("Claim_Sam"):FireServer(unpack(args))
-task.wait()
+game.Players.LocalPlayer.Backpack:FindFirstChild("Compass").Parent = game.Players.LocalPlayer.Character
+game.Players.LocalPlayer.Character:FindFirstChild("Compass").Parent = game.Workspace

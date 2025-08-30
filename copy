@@ -5,4 +5,5 @@ everyClipboard(tostring(txt))
 end
 end
 toClipboard(game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame)    
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1281.1134, 216.999985, -1313.95166, -0.974711835, 0, -0.223465621, 0, 1, 0, 0.223465621, 0, -0.974711835)
 

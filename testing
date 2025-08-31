@@ -11,12 +11,12 @@ repeat wait() until game.Players.LocalPlayer.Character:FindFirstChild("Humanoid"
                     end)
 repeat task.wait() until #game:GetService("Players").LocalPlayer.Backpack:GetChildren() > 0
 task.wait(0.5)
-game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(4793.49023, 569.999939, -7057.96045, 0.887364686, 5.9662956e-12, -0.461068302, -5.29429885e-12, 1, 2.75083255e-12, 0.461068302, 4.18706319e-17, 0.887364686)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1281.1134, 216.999985, -1313.95166, -0.974711835, 0, -0.223465621, 0, 1, 0, 0.223465621, 0, -0.974711835)
 task.wait(2)
 local args = {
 	"Claim1"
 }
-game:GetService("ReplicatedStorage"):WaitForChild("Connections"):WaitForChild("Claim_Sam"):FireServer(unpack(args))
+game:GetService("ReplicatedStorage"):FindFirstChild("Connections"):FindFirstChild("Claim_Sam"):FireServer(unpack(args))
 repeat task.wait() until game.Players.LocalPlayer.Backpack:FindFirstChild("Compass")
 game.Players.LocalPlayer.Backpack:FindFirstChild("Compass").Parent = game.Players.LocalPlayer.Character
 task.wait()

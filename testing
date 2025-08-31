@@ -21,5 +21,4 @@ repeat task.wait() until game.Players.LocalPlayer.Backpack:FindFirstChild("Compa
 game.Players.LocalPlayer.Backpack:FindFirstChild("Compass").Parent = game.Players.LocalPlayer.Character
 task.wait()
 game.Players.LocalPlayer.Character:FindFirstChild("Compass").Parent = game.Workspace
-game.Players.LocalPlayer:Kick("Rejoining Server, Please Wait...")
 game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId, game.JobId, game:GetService("Players").LocalPlayer)   

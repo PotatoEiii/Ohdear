@@ -1,1 +1,4 @@
 loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+
+a = CFrame.new(500000, 50000, -365, 0, 0, 1, 1, 0, 0, 0, 1, 0)
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = a

@@ -12,6 +12,7 @@
     SafeZoneOuterSpace.Anchored = true
 
 getgenv().farmstats = true
+
 function amongus()
 for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
 if v:IsA("ClickDetector") then
@@ -26,7 +27,7 @@ end
 end
 
 
-spawn(function()
+task.spawn(function()
 while wait(0.1) do
                pcall(function()
                         if game:GetService("Players").LocalPlayer.PlayerGui.Load.Frame.Visible == true then
@@ -45,22 +46,22 @@ while getgenv().farmstats do task.wait(0.1)
 pcall(function()
 repeat task.wait()
 for i,v in pairs(game:GetService("Workspace").Barrels.Barrels:GetDescendants()) do
-if v.Name == "Barrel" and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
-game:GetService("Workspace")[""..usingname].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
-task.wait(0.3)
+if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and v.Name == "Barrel" and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
+game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
+task.wait(0.2)
 amongus()
 end
 end
 for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
-if v.Name == "Crate" and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
-game:GetService("Workspace")[""..usingname].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
-task.wait(0.3)
+if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and v.Name == "Crate" and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
+game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
+task.wait(0.2)
 amongus()
 end
 end
-if getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
-game:GetService("Workspace")[""..usingname].HumanoidRootPart.CFrame = game:GetService("Workspace")["SafeZoneOuterSpacePart"].CFrame * CFrame.new(0, 5, 0)
-task.wait(0.3)
+if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
+game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = game:GetService("Workspace")["SafeZoneOuterSpacePart"].CFrame * CFrame.new(0, 5, 0)
+task.wait(0.2)
 amongus()
 workspace:WaitForChild("Merchants"):WaitForChild("FishMerchant"):WaitForChild("Clickable"):WaitForChild("Retum"):FireServer()
 end

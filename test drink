@@ -14,14 +14,9 @@
 getgenv().farmstats = true
 
 function amongus()
-for i,v in pairs(game:GetService("Workspace").Barrels.Barrels:GetChildren()()) do
-if v.Position.Y < 5000 then
-fireclickdetector(v:FindFirstChild("ClickDetector"))
-end
-end
-for i,v in pairs(game:GetService("Workspace").Barrels.Crates:GetChildren()()) do
-if v.Position.Y < 5000 then
-fireclickdetector(v:FindFirstChild("ClickDetector"))
+for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+if v:IsA("ClickDetector") then
+fireclickdetector(v)
 end
 end
 for i,v in pairs(game:GetService("Workspace").Island8.Kitchen:GetDescendants()) do

@@ -64,10 +64,10 @@ end
 end
 if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
 game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = game:GetService("Workspace")["SafeZoneOuterSpacePart"].CFrame * CFrame.new(0, 5, 0)
-task.wait(0.2)
+task.wait(2)
 amongus()
 end
-task.wait(30)
+task.wait(13)
 until not getgenv().farmstats or game:GetService("Players").LocalPlayer.Character.Humanoid.Health == 0
 end)
 end

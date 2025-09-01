@@ -9,3 +9,34 @@ game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(-1281.11
 -- sam
 game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(4793.49023, 569.999939, -7057.96045, 0.887364686, 5.9662956e-12, -0.461068302, -5.29429885e-12, 1, 2.75083255e-12, 0.461068302, 4.18706319e-17, 0.887364686)
 -- 5k
+
+
+local xdrink = {}
+for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+pcall(function()
+if (v.Name == "Barrel" or v.Name == "Crate") and v.Position.Y < 5000 then
+table.insert(xdrink, v)
+end
+end)
+end
+getgenv().farmstats = true
+
+task.spawn(function()
+while getgenv().farmstats do task.wait(0.1)
+pcall(function()
+repeat task.wait()
+for i,v in pairs(xdrink) do
+if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
+game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
+task.wait(0.5)
+end
+end
+if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
+game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = game:GetService("Workspace")["SafeZoneOuterSpacePart"].CFrame * CFrame.new(0, 5, 0)
+task.wait(2)
+end
+task.wait(14)
+until not getgenv().farmstats or game:GetService("Players").LocalPlayer.Character.Humanoid.Health == 0
+end)
+end
+end)

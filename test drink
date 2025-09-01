@@ -67,7 +67,7 @@ game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart
 task.wait(2)
 amongus()
 end
-task.wait(13)
+task.wait(14)
 until not getgenv().farmstats or game:GetService("Players").LocalPlayer.Character.Humanoid.Health == 0
 end)
 end

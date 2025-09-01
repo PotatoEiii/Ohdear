@@ -12,13 +12,28 @@ game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(4793.490
 
 
 local xdrink = {}
-for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+
+for _, v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+if v.Name == "Barrel" or v.Name == "Crate" then
 pcall(function()
-if (v.Name == "Barrel" or v.Name == "Crate") and v.Position.Y < 500 and v.Position.X < 500000 and v.Position.X > -500000 then
-table.insert(xdrink, v)
+if v.Position.X > 500000 or v.Position.Z > 500000 or v.Position.Y > 5000 then
+v.Name = "Conmemay"
 end
 end)
 end
+end
+
+for _, v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+if v.Name == "Barrel" or v.Name == "Crate" then
+pcall(function()
+if v.Position.X < 500000 and v.Position.Z < 500000 and v.Position.Y < 5000 then
+table.insert(xdrink,v)
+end
+end)
+end
+end
+
+
 getgenv().farmstats = true
 
 task.spawn(function()
@@ -40,3 +55,5 @@ until not getgenv().farmstats or game:GetService("Players").LocalPlayer.Characte
 end)
 end
 end)
+
+

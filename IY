@@ -2,3 +2,12 @@ loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/
 
 a = CFrame.new(500000, 50000, -365, 0, 0, 1, 1, 0, 0, 0, 1, 0)
 game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = a
+
+local xdrink = {}
+for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+pcall(function()
+if (v.Name == "Barrel" or v.Name == "Crate") and not v:FindFirstChild("ClickDetector"):FindFirstChild("Script") then
+table.insert(xdrink, v)
+end
+end)
+end

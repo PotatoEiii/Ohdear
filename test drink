@@ -41,26 +41,25 @@ while wait(0.1) do
 end
 end)
 
+local xdrink = {}
+for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
+pcall(function()
+if (v.Name == "Barrel" or v.Name == "Crate") and v.Position.Y < 5000 then
+table.insert(xdrink, v)
+end
+end)
+end
+
+
 task.spawn(function()
 while getgenv().farmstats do task.wait(0.1)
 pcall(function()
 repeat task.wait()
-for i,v in pairs(game:GetService("Workspace").Barrels.Barrels:GetDescendants()) do
-if v.Name == "Barrel" and v.Position.Y < 5000 then
+for i,v in pairs(xdrink) do
 if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
 game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
 task.wait()
 amongus()
-end
-end
-end
-for i,v in pairs(game:GetService("Workspace").Barrels.Crate:GetDescendants()) do
-if v.Name == "Crate" and v.Position.Y < 5000 then
-if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
-game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = v.CFrame + Vector3.new(0, 5, 0)
-task.wait()
-amongus()
-end
 end
 end
 if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then

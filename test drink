@@ -19,11 +19,6 @@ if v:IsA("ClickDetector") then
 fireclickdetector(v)
 end
 end
-for i,v in pairs(game:GetService("Workspace").Island8.Kitchen:GetDescendants()) do
-if v:IsA("ClickDetector") then
-fireclickdetector(v)
-end
-end
 end
 
 
@@ -94,7 +89,11 @@ end
 if game:GetService("Players").LocalPlayer.Character.Humanoid.Health ~= 0 and getgenv().farmstats == true and not game:GetService("Players").LocalPlayer.Backpack:FindFirstChild("Compass") and not game:GetService("Players").LocalPlayer.Character:FindFirstChild("Compass") then
 game:GetService("Workspace")[""..game.Players.LocalPlayer.Name].HumanoidRootPart.CFrame = game:GetService("Workspace")["SafeZoneOuterSpacePart"].CFrame * CFrame.new(0, 5, 0)
 task.wait(2)
-amongus()
+for i,v in pairs(game:GetService("Workspace").Island8.Kitchen:GetDescendants()) do
+if v:IsA("ClickDetector") then
+fireclickdetector(v)
+end
+end
 end
 task.wait(14)
 until not getgenv().farmstats or game:GetService("Players").LocalPlayer.Character.Humanoid.Health == 0

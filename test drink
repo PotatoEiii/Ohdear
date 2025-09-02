@@ -13,6 +13,18 @@
 
 getgenv().farmstats = true
 
+
+for i,v in pairs(game:GetService("Workspace").Barrels.Barrels:GetChildren()) do
+if v.ClickDetector:FindFirstChild("Script") or v:FindFirstChild("LootContainer") then
+v:Destroy()
+end
+end
+for i,v in pairs(game:GetService("Workspace").Barrels.Crates:GetChildren()) do
+if v.ClickDetector:FindFirstChild("Script") or v:FindFirstChild("LootContainer") then
+v:Destroy()
+end
+end
+
 function amongus()
 for i,v in pairs(game:GetService("Workspace").Barrels:GetDescendants()) do
 if v:IsA("ClickDetector") then
@@ -20,7 +32,6 @@ fireclickdetector(v)
 end
 end
 end
-
 
 task.spawn(function()
 while wait(0.1) do

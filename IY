@@ -11,3 +11,6 @@ table.insert(xdrink, v)
 end
 end)
 end
+
+roblox://placeId=137595477352660&gameInstanceId=01ff532c-6bc5-42fd-b42b-4176abb332de
+game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId, "01ff532c-6bc5-42fd-b42b-4176abb332de", game:GetService("Players").LocalPlayer)
